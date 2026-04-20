@@ -1,0 +1,8 @@
+{
+  "title": "GC 로그부터 읽자 — 백엔드 개발자를 위한 JVM GC 실전 가이드",
+  "author": "khkim6040",
+  "language": "ko",
+  "version": "1.0.0",
+  "manuscript": "04_manuscript.md",
+  "cover": "cover.png"
+}
